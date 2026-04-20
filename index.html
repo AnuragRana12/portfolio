@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Anurag Rana | Data Analyst & ML Engineer</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+<h2>ANURAG RANA</h2>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+<button id="themeToggle">🌙</button>
+
+<a href="resume.pdf" download class="resume-btn">
+Download Resume
+</a>
+
+</div>
+
+</nav>
+
+<!-- HOME -->
+<section id="home">
+
+<h1>Hello 👋 I'm <span>Anurag Rana</span></h1>
+
+<h2 id="typing"></h2>
+
+</section>
+
+<!-- FILTER BUTTONS -->
+<section class="filter">
+
+<button onclick="filterProject('all')">All</button>
+<button onclick="filterProject('data')">Data Analyst</button>
+<button onclick="filterProject('ml')">Machine Learning</button>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+
+<!-- DATA PROJECT -->
+<div class="card data">
+<h3>Amazon Sales Dashboard</h3>
+<p>Power BI dashboard analysing 10k+ records.</p>
+</div>
+
+<div class="card data">
+<h3>Sales Analysis Dashboard</h3>
+<p>Revenue trend & KPI reporting dashboard.</p>
+</div>
+
+<div class="card data">
+<h3>Virat Kohli Performance Dashboard</h3>
+<p>Sports analytics visualization project.</p>
+</div>
+
+<!-- MACHINE LEARNING PROJECTS -->
+<div class="card ml">
+<h3>Fake News Detection</h3>
+<p>ML model using NLP & Scikit-learn.</p>
+</div>
+
+<div class="card ml">
+<h3>Face Recognition System</h3>
+<p>CNN deep learning model using TensorFlow & OpenCV.</p>
+</div>
+
+<div class="card ml">
+<h3>Fabric Defect Detection (Hackathon Project)</h3>
+<p>YOLOv8 AI defect detection system with IoT integration.</p>
+</div>
+
+</section>
+
+<!-- GITHUB AUTO PROJECTS -->
+<section>
+
+<h2>GitHub Projects</h2>
+
+<div id="githubProjects" class="projects"></div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+© 2024 Anurag Rana | Data Analyst
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

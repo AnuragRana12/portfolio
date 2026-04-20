@@ -1,0 +1,76 @@
+body{
+font-family:Arial;
+margin:0;
+background:#0f172a;
+color:white;
+transition:.4s;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.resume-btn{
+background:#38bdf8;
+padding:8px 15px;
+border-radius:6px;
+}
+
+section{
+padding:70px;
+text-align:center;
+}
+
+span{
+color:#38bdf8;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#020617;
+padding:25px;
+border-radius:10px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+cursor:pointer;
+border-radius:6px;
+}
+
+.light{
+background:white;
+color:black;
+}
+
+.light nav{
+background:#eee;
+}
+
+.light .card{
+background:white;
+}
